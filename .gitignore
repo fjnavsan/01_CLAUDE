@@ -6,6 +6,7 @@ Thumbs.db
 .env
 .venv/
 venv/
+CASO_03ECOMMERCE/
 __pycache__/
 *.py[cod]
 

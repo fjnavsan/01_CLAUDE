@@ -27,8 +27,7 @@
 ## 4\. Crear el entorno del proyecto
 
 1. Ask: en base a los objetivos ¿que librerias deberia instalar al menos inicialmente?
-2. @terminal Instala y activa el entorno llamándolo caso3-ecommerce
-3. Abre un notebook y haz click en Select Kernel - Python Environments y selecciona el caso3-ecommerce
+2. Crea el entorno `CASO_03ECOMMERCE` e instala las dependencias con `pip install -r requirements.txt`.
+3. Abre un notebook y haz click en Select Kernel - Python Environments y selecciona `CASO_03ECOMMERCE`.
 
 ✅ Con esto ya tenemos el proyecto listo: estructura organizada, repositorio en GitHub y entorno mínimo creado en **VSCode**.
-

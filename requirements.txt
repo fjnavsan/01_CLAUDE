@@ -1,0 +1,9 @@
+ipykernel
+holidays
+matplotlib
+numpy
+pandas
+plotly
+scikit-learn
+seaborn
+sqlalchemy
